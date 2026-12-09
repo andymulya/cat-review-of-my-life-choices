@@ -1,13 +1,17 @@
-"""Two Stars: Standing-Up Dinners — one line for make.fun bounty u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.
+"""Two Stars: Standing-Up Dinners — a cat's review, for make.fun.
 
-Standard library only. Fully deterministic: the same bytes on every run.
-Cat priorities judge the human's hours, food, love life and bed ownership in one verdict; the turn lands on the laundry.
+Standard library only, fully deterministic. Cat priorities judge the
+human's hours, food, love life and bed ownership in one verdict; the
+turn lands on the warm laundry.
 """
 
 import os
 from pathlib import Path
 
-LINE = "Two stars: forty hours a week for food he eats standing up, no mate, and he still calls the warm laundry I sleep on 'his' bed."
+LINE = (
+    "Two stars: forty hours a week for food he eats standing up, no "
+    "mate, and he still calls the warm laundry I sleep on 'his' bed."
+)
 MAX_CHARS = 199
 
 
