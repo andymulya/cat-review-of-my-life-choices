@@ -2,7 +2,7 @@
 
 Standard library only, fully deterministic. Cat priorities judge the
 human's hours, food, love life and bed ownership in one verdict; the
-turn lands on the warm laundry.
+turn lands on the warm laundry he claims as his bed.
 """
 
 import os
